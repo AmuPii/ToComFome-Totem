@@ -15,3 +15,12 @@ pizza-burger-totem/node_modules/
 # Banco local e uploads gerados em execução
 backend/data/
 data/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Configurações locais de IDE
+.vscode/
+
