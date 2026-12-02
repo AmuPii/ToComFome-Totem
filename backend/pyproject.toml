@@ -1,0 +1,11 @@
+[project]
+name = "tocomfome-backend"
+version = "0.1.0"
+description = "API do ToComFome Totem (FastAPI + SQLite)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]

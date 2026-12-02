@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Totem (Janela 520x920)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/totem.py",
+      "args": ["--windowed"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Totem (Tela Cheia)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/totem.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Painel Gerenciador (Flet)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/gerenciador.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

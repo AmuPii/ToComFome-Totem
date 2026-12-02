@@ -1,0 +1,17 @@
+# Ambientes virtuais e caches Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Builds e artefatos PyInstaller / Node
+dist/
+build/
+*.spec
+node_modules/
+pizza-burger-totem/dist/
+pizza-burger-totem/node_modules/
+
+# Banco local e uploads gerados em execução
+backend/data/
+data/
